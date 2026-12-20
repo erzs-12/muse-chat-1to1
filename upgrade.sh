@@ -48,7 +48,7 @@ read_version() {  # $1=目录; 无 VERSION 文件视为 1.0.0（首版无标记�
 
 # ---- 解包新包
 TMPDIR_PKG=""
-cleanup_tmp() { [ -n "$TMPDIR_PKG" ] && rm -rf "$TMPDIR_PKG"; }
+cleanup_tmp() { if [ -n "$TMPDIR_PKG" ]; then rm -rf "$TMPDIR_PKG"; fi; return 0; }
 trap 'cleanup_tmp; rm -f "$0"' EXIT
 if [ -d "$PKG_INPUT" ]; then
   PKG_DIR="$(cd "$PKG_INPUT" && pwd)"

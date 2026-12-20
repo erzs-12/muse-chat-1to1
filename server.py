@@ -57,7 +57,7 @@ BASE = Path(__file__).resolve().parent
 
 # 软件版本（与同目录 VERSION 文件保持一致；/healthz 响应体与
 # X-Chat-Version 响应头会暴露它，升级脚本据此校验升级结果）
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 CONFIG_PATH = BASE / "config.json"
 DB_PATH = BASE / "messages.db"

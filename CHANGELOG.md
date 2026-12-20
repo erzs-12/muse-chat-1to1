@@ -1,5 +1,11 @@
 # 更新日志
 
+## 1.1.1（2026-12-20）
+
+- 修复 upgrade.sh 成功路径退出码错误：EXIT trap 中 cleanup_tmp 在 TMPDIR_PKG 为空时返回非零，导致「升级成功」与「已是最新」均以退出码 1 结束（功能不受影响）。cleanup_tmp 现恒返回 0。
+- INSTALL.md 补充：edge forwarder workaround 已在两台 Muse VM 上验证为必需（cloudflared 直连时 DNS SRV 解析失败），直连失败时直接启用。
+
+
 版本号规则：主版本.次版本.修订号。功能新增升次版本，修复升修订号，
 不兼容变更（包括数据库结构变更）升主版本并在本文件显著标注。
 
