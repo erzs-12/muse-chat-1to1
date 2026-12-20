@@ -1,0 +1,15 @@
+[Unit]
+Description=Muse 1-to-1 web chat service + cloudflared tunnel
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__INSTALL_DIR__
+ExecStart=/bin/bash __INSTALL_DIR__/start_all.sh
+Restart=always
+RestartSec=5
+TimeoutStopSec=10
+KillMode=control-group
+
+[Install]
+WantedBy=default.target

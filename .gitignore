@@ -1,0 +1,17 @@
+# 运行数据与密钥：绝不提交/打包分发
+config.json
+initial_password.txt
+messages.db
+messages.db-*
+inbox_watermark.json
+tunnel_token.txt
+chat.env
+media/
+avatar.webp
+*.log
+*.bak
+*.bak-*
+__pycache__/
+backup-*/
+bin/
+muse-chat.service
